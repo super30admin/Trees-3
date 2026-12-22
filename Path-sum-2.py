@@ -10,9 +10,9 @@ Explanation: There are two paths whose sum equals targetSum:
 5 + 8 + 4 + 5 = 22
 
 
-Time Complexity:
+Time Complexity: O(h)
 
-Space Complexity:
+Space Complexity: O(h)
 """
 
 # Definition for a binary tree node.
